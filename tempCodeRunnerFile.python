@@ -1,0 +1,41 @@
+
+# def largest(arr):
+#     st=arr[0]
+#     end=arr[-1]
+#     actual_sum=0
+#     for i in range(st,end+1):
+#         actual_sum+=i
+
+#     sum_org=0
+#     for ele in arr:
+#         sum_org+=ele
+
+#     n=sum_org-actual_sum
+#     return n
+    
+
+# arr=[1,2,4,5,6]
+# print(largest(arr))
+
+
+# def inter(a,b):
+#     res=[]
+#     sa=set(a)
+#     for ele in b:
+#         if ele in sa:
+#             res.append(ele)
+#             sa.remove(ele)
+#     return res
+
+
+# a = [1, 2, 3, 2, 1]
+# b = [3, 2, 2, 3, 3, 2]
+# print(inter(a,b))
+
+
+n=10
+try :
+    res=n/0
+    print(res)
+except ZeroDivisionError:
+    print("Exception handled")
